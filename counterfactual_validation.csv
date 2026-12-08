@@ -1,0 +1,13 @@
+Date,Model,Scope,Tested reason,Original forecast,Modified forecast,Attributed contribution,Measured effect,Result
+2012-12-04,LightGBM,Daily total,Recent rental demand,6098.001638303609,5711.991224904486,296.2219134601209,386.0104133991226,Supported
+2012-12-04,LightGBM,08:00,Weekly rental patterns,726.7743560272031,640.7282705326313,63.61349905259999,86.0460854945718,Supported
+2012-12-04,LightGBM,17:00,Recent rental demand,668.6919570969596,600.162245686394,39.480241346427135,68.5297114105656,Supported
+2012-12-04,LightGBM,18:00,Recent rental demand,644.0137468711899,534.2299026852724,54.801076067978784,109.78384418591759,Supported
+2012-12-04,Seasonal Naive,Daily total,Historical matching-hour demand,3959.0,4816.25,-857.25,-857.25,Supported
+2012-12-04,Seasonal Naive,17:00,Historical matching-hour demand,527.0,487.25,39.75,39.75,Supported
+2012-12-04,Seasonal Naive,08:00,Historical matching-hour demand,500.0,556.25,-56.25,-56.25,Supported
+2012-12-04,Seasonal Naive,18:00,Historical matching-hour demand,482.0,437.25,44.75,44.75,Supported
+2012-12-04,AutoReg,Daily total,Last week's rental demand,5157.230170674389,5474.94801506556,-317.7178443911714,-317.71784439117073,Supported
+2012-12-04,AutoReg,08:00,Rental demand two weeks earlier,607.1214709229383,574.5903922486885,32.5310786742497,32.531078674249784,Supported
+2012-12-04,AutoReg,17:00,Yesterday's rental demand,582.662197552478,559.4773388135336,23.184858738944456,23.1848587389444,Supported
+2012-12-04,AutoReg,18:00,Yesterday's rental demand,547.4663135976198,516.2266213061781,31.239692291441614,31.239692291441656,Supported

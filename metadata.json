@@ -1,0 +1,6 @@
+{
+  "selected_model": "LightGBM",
+  "test_start": "2012-12-04",
+  "test_end": "2012-12-31",
+  "cpu_runtime": 0.5495498349996524
+}

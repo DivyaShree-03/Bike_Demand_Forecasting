@@ -1,0 +1,4 @@
+Setting,Before,After,MAE before,MAE after
+Number of leaves,31,15,55.15527076636528,54.35133477177406
+Learning rate,0.05,0.10,55.15527076636528,53.376622109503444
+Historical lags,4 lags,2 lags,55.15527076636528,56.574324801055
